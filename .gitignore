@@ -1,1 +1,3 @@
 node_modules/.pnpm/@next+swc-darwin-arm64*/**/next-swc.darwin-arm64.node
+config.bat
+node_modules
